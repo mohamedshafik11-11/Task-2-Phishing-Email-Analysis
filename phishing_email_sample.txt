@@ -1,0 +1,24 @@
+**Subject:** Congratulations! You Have Been Selected for a Job Opportunity
+
+**From:** HR Recruitment Team - careers@techmahindra-careers.example
+
+**To:** applicant@example.com
+
+**Email Body:**
+
+Dear Applicant,
+
+Congratulations!
+
+Your profile has been shortlisted for an exciting job opportunity at our company.
+
+To confirm your selection, you must complete the registration process within 24 hours.
+
+Please click the link below and submit your personal details to proceed with the recruitment process.
+
+**Complete Registration:** http://job-verification.example.invalid/register
+
+A processing fee may be required to confirm your application.
+
+Regards,  
+HR Recruitment Team
